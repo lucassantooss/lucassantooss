@@ -63,5 +63,5 @@ Bienvenido/a a mi perfil de GitHub. Soy estudiante de **2º de DAM** (Desarrollo
 
 ### 📫 Cómo contactarme
 
-- [LinkedIn](www.linkedin.com/in/lucassantosalvarez)
+- [LinkedIn](https://www.linkedin.com/in/lucassantosalvarez)
 - [Email](mailto:lucassantosalvarez20@gmail.com)
