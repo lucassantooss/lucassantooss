@@ -11,7 +11,7 @@ Bienvenido/a a mi perfil de GitHub. Soy estudiante de **2º de DAM** (Desarrollo
 - 💻 Actualmente enfocando mi aprendizaje en arquitecturas robustas, flujos de desarrollo ágiles y sistemas de gestión empresarial.
 - 🛠️ Acostumbrado a trabajar en múltiples entornos: desarrollo fluidamente en **macOS**, con sólida experiencia en administración y despliegue sobre **Linux (Mint)** y configuración de herramientas en **Windows**.
 - 🧠 Gran interés en potenciar la productividad con Inteligencia Artificial: utilizo herramientas locales como **Ollama (Qwen 2.5 Coder)** y **Aider** directamente en la terminal para automatizar, escribir y revisar mi código de manera eficiente.
-- 🎾 Fuera de las líneas de código, me gusta el pádel (siempre atento al circuito de Premier Padel) y busco aplicar mis aficiones personales a mis proyectos de software.
+- 🎾 Fuera de las líneas de código, me gusta el pádel y busco aplicar mis aficiones personales a mis proyectos de software.
 
 ---
 
